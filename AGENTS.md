@@ -7,5 +7,5 @@ FitZone is a frontend-only React 19 + Vite 8 SPA (npm). There is no backend, dat
 Non-obvious notes:
 - Vite `base` is `/FitZone/`, so the dev server serves the app at `http://localhost:5173/FitZone/` (not `/`). Root `/` returns 404.
 - `npm run build` outputs to the git-tracked `docs/` folder (GitHub Pages deploy target). A build changes asset hashes in `docs/`; run `git checkout -- docs` afterward to avoid committing build artifacts unless you intend to.
-- No test framework is configured; `npm run lint` ignores the `dist/` and `docs/` build output. It currently reports 1 pre-existing warning (`src/hooks/useInView.js`, react-hooks/exhaustive-deps).
+- No test framework is configured; `npm run lint` ignores the `dist/` and `docs/` build output. It currently reports no errors or warnings.
 - Auth is mock/client-side (localStorage). Demo logins (password `password123` for all): `admin@fitzone.com`, `staff@fitzone.com`, `customer@fitzone.com`, gating the `/dashboard/{admin,staff,customer}` routes.
